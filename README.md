@@ -26,4 +26,3 @@ Investigar o descolamento entre a inflação de alimentos e a inflação geral (
 ## 💡 Principais Insights
 * **Pressão Alimentar:** A inflação média mensal de alimentos (`0,48%`) superou a inflação geral (`0,41%`), com picos críticos em 2022 e 2024 que corroeram o poder de compra.
 * **Rigidez do Endividamento:** Mesmo com a elevação da Meta Selic de `7,75%` até `15,00%`, o endividamento das famílias manteve-se rígido na faixa de `48%` a `50%` da renda anual.
-*
